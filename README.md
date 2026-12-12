@@ -40,9 +40,9 @@
 
 | | |
 |---|---|
+| **2.3** | Far less memory |
 | **2.2** | New installer, lighter |
 | **2.1** | No passphrase needed |
-| **2.0** | New look, updates itself |
 
 ## Questions
 

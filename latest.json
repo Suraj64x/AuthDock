@@ -1,11 +1,11 @@
 {
-  "version": "2.2.0",
-  "notes": "New installer, lighter",
-  "pub_date": "2026-12-12T16:50:34.167Z",
+  "version": "2.3.0",
+  "notes": "Far less memory",
+  "pub_date": "2026-12-12T19:26:39.033Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYlJYK255NWwvLytEVksvd2lzUDduTXhQdTFvWmtHdnVkc3hxbXUrSDZybnM4bGE3cU9Hc1d1YmRZejJIQ2JlcVBGeHI2NnErMHhXYkJ0a0h1bjF5THcwZ0pRNFhWdlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk0MjM0CWZpbGU6QXV0aERvY2stMi4yLmV4ZQl2ZXJzaW9uOjIuMi4wCjE5UVdZenpKY2NCdlptME5IMDBjWXBhOGs1OXlFYi9pQzlyYTg4Mml2ODVNUmIxZEhlRjZkY01rUWtBMlo2V0sycjdZUUFwWjc3cEVxMnZKb01sS0NBPT0K",
-      "url": "https://suraj64x.github.io/AuthDock/AuthDock-2.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYlJYK255NWwvLzdIbncyc0tmTkl3dTZvb3VjelVOcE1sZEc2MGc4TWpRVWFJV0M0RVk2OEFaMEFGWVplQ09qckhwT29QdkM1Rmdtck5aZi96KzUxZEJTQTZMWFBRS0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzNTk5CWZpbGU6QXV0aERvY2stMi4zLmV4ZQl2ZXJzaW9uOjIuMy4wCmVFLytwS0ZDd01ZQ2JGQ0IyczRqcUp0T0NlR2N2djZ6MGl6RW9JekJQcTFZcHJ2SVl6b2c0UG9BV1NIUnB0UTBlSnJmY1VjRytCNGgwNUhybVJwTUJ3PT0K",
+      "url": "https://suraj64x.github.io/AuthDock/AuthDock-2.3.exe"
     }
   }
 }
