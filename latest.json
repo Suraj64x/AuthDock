@@ -1,0 +1,11 @@
+{
+  "version": "2.2.0",
+  "notes": "New installer, lighter",
+  "pub_date": "2026-12-12T16:50:34.167Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYlJYK255NWwvLytEVksvd2lzUDduTXhQdTFvWmtHdnVkc3hxbXUrSDZybnM4bGE3cU9Hc1d1YmRZejJIQ2JlcVBGeHI2NnErMHhXYkJ0a0h1bjF5THcwZ0pRNFhWdlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk0MjM0CWZpbGU6QXV0aERvY2stMi4yLmV4ZQl2ZXJzaW9uOjIuMi4wCjE5UVdZenpKY2NCdlptME5IMDBjWXBhOGs1OXlFYi9pQzlyYTg4Mml2ODVNUmIxZEhlRjZkY01rUWtBMlo2V0sycjdZUUFwWjc3cEVxMnZKb01sS0NBPT0K",
+      "url": "https://suraj64x.github.io/AuthDock/AuthDock-2.2.exe"
+    }
+  }
+}
